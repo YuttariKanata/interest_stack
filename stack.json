@@ -1,7 +1,21 @@
 {
     "stack": [
         {
-            "context": "Drop1とは何かを知る　未完\nNKSさんのサイトにあるDrop1のアルゴリズムを理解する　未完\nDrop1を高速化していーなさんに勝つ　未完\n絶対勝つ",
+            "context": "リンクに貼ったやつで、M(1,2,3)の収束上限を近似してみたい。",
+            "id": "frame-18",
+            "link": "https://mathlog.info/articles/PVqpKf0SAtEVgxPZPIX3",
+            "pushed_at": "2026-11-24",
+            "title": "超三色関数の収束域を調べよう"
+        },
+        {
+            "context": "リンクの通りで、約数の二乗和が平方数となる数の割合がx^(1-(2+o(1))*(logloglog x)/(loglog x))になるかも見たいな話",
+            "id": "frame-19",
+            "link": "https://x.com/MAGNA81407795/status/2125066223352533020",
+            "pushed_at": "2026-11-24",
+            "title": "約数の二乗和が平方数となる数"
+        },
+        {
+            "context": "Drop1とは何かを知る　OK\nNKSさんのサイトにあるDrop1のアルゴリズムを理解する　しない\nDrop1を高速化していーなさんに勝つ　未完\n絶対勝つ",
             "id": "frame-16",
             "link": "https://infseries.com/content/drop1.html",
             "pushed_at": "2026-09-04",
@@ -127,5 +141,5 @@
             "title": "LLL-Inplace.jl [完成]"
         }
     ],
-    "updated_at": "2026-10-17T18:29:05Z"
+    "updated_at": "2026-11-24T03:31:08Z"
 }
