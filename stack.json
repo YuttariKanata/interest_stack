@@ -1,11 +1,11 @@
 {
     "stack": [
         {
-            "context": "リンクに貼ったやつで、M(1,2,3)の収束上限を近似してみたい。",
-            "id": "frame-18",
-            "link": "https://mathlog.info/articles/PVqpKf0SAtEVgxPZPIX3",
-            "pushed_at": "2026-11-24",
-            "title": "超三色関数の収束域を調べよう"
+            "context": "phi(n)の総和関数、高速化したいよねという思いが少し滲んでしまい、アイデアが尽きないため囚われる予定。",
+            "id": "frame-20",
+            "link": "https://x.com/vunu_unuv/status/2126945067604889680?a=sKwcDsTaAKtwMhg-Iyo&s=20",
+            "pushed_at": "2026-11-29",
+            "title": "phi(n)の総和関数高速化"
         },
         {
             "context": "リンクの通りで、約数の二乗和が平方数となる数の割合がx^(1-(2+o(1))*(logloglog x)/(loglog x))になるかも見たいな話",
@@ -99,6 +99,13 @@
             "title": "第二ファイゲンバウム定数100万桁"
         },
         {
+            "context": "リンクに貼ったやつで、M(1,2,3)の収束上限を近似してみたい。",
+            "id": "frame-18",
+            "link": "https://mathlog.info/articles/PVqpKf0SAtEVgxPZPIX3",
+            "pushed_at": "2026-11-24",
+            "title": "超三色関数の収束域を調べよう [完成]"
+        },
+        {
             "context": "自分(Y.K.495, 数値計算bot)が今何のコードに取り組んでいるの？というのを可視化して公表\nそうすることによって自分のモチベを上げたい、、、なんて高尚な思いは無く、\nただただ僕がどれだけ努力しているのか見てほしいだけのカス",
             "id": "frame-12",
             "link": "https://github.com/YuttariKanata/interest_stack",
@@ -141,5 +148,5 @@
             "title": "LLL-Inplace.jl [完成]"
         }
     ],
-    "updated_at": "2026-11-24T03:31:08Z"
+    "updated_at": "2026-11-29T11:14:38Z"
 }
