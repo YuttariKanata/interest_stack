@@ -1,18 +1,18 @@
 {
     "stack": [
         {
-            "context": "phi(n)の総和関数、高速化したいよねという思いが少し滲んでしまい、アイデアが尽きないため囚われる予定。",
-            "id": "frame-20",
-            "link": "https://x.com/vunu_unuv/status/2126945067604889680?a=sKwcDsTaAKtwMhg-Iyo&s=20",
-            "pushed_at": "2026-11-29",
-            "title": "phi(n)の総和関数高速化"
-        },
-        {
             "context": "めっちゃはやいisqrtを、uint128_tでほしいよねぇ、\nこれはできた。\nじゃあ、めっちゃはやい4乗根を求める関数も、uint128_tでほしいよなぁ　未完",
             "id": "frame-11",
             "link": "https://github.com/YuttariKanata/fast_isqrt",
             "pushed_at": "2026-09-03",
             "title": "fast_isqrt"
+        },
+        {
+            "context": "phi(n)の総和関数、高速化したいよねという思いが少し滲んでしまい、アイデアが尽きないため囚われる予定。",
+            "id": "frame-20",
+            "link": "https://x.com/vunu_unuv/status/2126945067604889680?a=sKwcDsTaAKtwMhg-Iyo&s=20",
+            "pushed_at": "2026-11-29",
+            "title": "phi(n)の総和関数高速化"
         },
         {
             "context": "リンクの通りで、約数の二乗和が平方数となる数の割合がx^(1-(2+o(1))*(logloglog x)/(loglog x))になるかも見たいな話",
@@ -148,5 +148,5 @@
             "title": "LLL-Inplace.jl [完成]"
         }
     ],
-    "updated_at": "2026-12-06T11:00:34Z"
+    "updated_at": "2026-12-06T11:03:17Z"
 }
